@@ -18,19 +18,19 @@
 mindmap
   root(("Multiflora_Rose"))
     Identity
-      "CTF player"
+      "CTF"
       "Builder"
-      "Challenge hunter"
+      "Hunter"
     Doctrine
-      "Automate the grind"
-      "Dissect resistance"
+      "Automate"
+      "Dissect"
       "Push deeper"
     Output
-      "Exploit tooling"
-      "Puzzle systems"
-      "Weird builds"
+      "Tooling"
+      "Puzzles"
+      "Builds"
     State
-      "Most active at unreasonable hours"
+      "Late-night active"
 ```
 
 </div>
@@ -50,33 +50,6 @@ Multiflora_Rose is the public name. I like code with sharp edges, challenge logi
   <img src="https://github-readme-stats.vercel.app/api?username=halliana-maker&show_icons=true&theme=transparent&title_color=f43f5e&text_color=e5e7eb&icon_color=22d3ee&border_color=334155" alt="GitHub stats" />
 </div>
 
-
-## CTF Spectrum
-
-<div align="center">
-
-```mermaid
-flowchart LR
-    A["CTF Spectrum"] --> W["Web<br/>logic breaks<br/>auth bypass<br/>edge-case abuse"]
-    A --> C["Crypto<br/>strange math<br/>bad randomness<br/>broken trust"]
-    A --> P["Pwn<br/>memory corruption<br/>debugging<br/>exploit chains"]
-    A --> R["Rev<br/>binary archaeology<br/>hidden logic<br/>fake calm"]
-    W --> X["Push harder"]
-    C --> X
-    P --> X
-    R --> X
-```
-
-</div>
-
-<div align="center">
-
-![TryHackMe](https://img.shields.io/badge/TryHackMe-in%20the%20lab-020617?style=for-the-badge&logo=tryhackme&logoColor=ef4444)
-![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-target%20acquired-020617?style=for-the-badge&logo=hackthebox&logoColor=9fef00)
-![CTF](https://img.shields.io/badge/CTF-always%20learning-020617?style=for-the-badge&logo=codeforces&logoColor=22d3ee)
-![Reverse](https://img.shields.io/badge/rev-hidden%20logic-020617?style=for-the-badge&logo=probot&logoColor=f43f5e)
-
-</div>
 
 ## Live Signals
 

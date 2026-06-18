@@ -5,33 +5,8 @@
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=29&duration=1650&pause=430&color=22D3EE&center=true&vCenter=true&width=1000&lines=%24+whoami+-%3E+Multiflora_Rose;%24+focus+-%3E+web+%7C+crypto+%7C+pwn+%7C+reverse;%24+signal+-%3E+late-night+scripts+and+stubborn+targets;%24+mode+-%3E+automate+the+boring+part" alt="Typing intro" />
 
 [![Views](https://komarev.com/ghpvc/?username=halliana-maker&style=for-the-badge&color=111827)](https://github.com/halliana-maker)
-[![Followers](https://img.shields.io/github/followers/halliana-maker?style=for-the-badge&color=f43f5e)](https://github.com/halliana-maker?tab=followers)
 [![Alias](https://img.shields.io/badge/alias-Multiflora__Rose-020617?style=for-the-badge&logo=ghost&logoColor=22d3ee)](https://github.com/halliana-maker)
-[![Mode](https://img.shields.io/badge/mode-operator-020617?style=for-the-badge&logo=proton&logoColor=9fef00)](https://github.com/halliana-maker)
 [![Specialties](https://img.shields.io/badge/web%20%7C%20crypto%20%7C%20pwn%20%7C%20rev-020617?style=for-the-badge&logo=hackthebox&logoColor=e5e7eb)](https://github.com/halliana-maker)
-
-</div>
-
-<div align="center">
-
-```mermaid
-mindmap
-  root(("Multiflora_Rose"))
-    Identity
-      "CTF"
-      "Builder"
-      "Hunter"
-    Doctrine
-      "Automate"
-      "Dissect"
-      "Push deeper"
-    Output
-      "Tooling"
-      "Puzzles"
-      "Builds"
-    State
-      "Late-night active"
-```
 
 </div>
 

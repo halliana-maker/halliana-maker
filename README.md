@@ -4,9 +4,9 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=29&duration=1650&pause=430&color=22D3EE&center=true&vCenter=true&width=1000&lines=%24+whoami+-%3E+Multiflora_Rose;%24+focus+-%3E+web+%7C+crypto+%7C+pwn+%7C+reverse;%24+signal+-%3E+late-night+scripts+and+stubborn+targets;%24+mode+-%3E+automate+the+boring+part" alt="Typing intro" />
 
-[![Views](https://komarev.com/ghpvc/?username=halliana-maker&style=for-the-badge&color=111827)](https://github.com/halliana-maker)
-[![Alias](https://img.shields.io/badge/alias-Multiflora__Rose-020617?style=for-the-badge&logo=ghost&logoColor=22d3ee)](https://github.com/halliana-maker)
-[![Specialties](https://img.shields.io/badge/web%20%7C%20crypto%20%7C%20pwn%20%7C%20rev-020617?style=for-the-badge&logo=hackthebox&logoColor=e5e7eb)](https://github.com/halliana-maker)
+[![Views](https://komarev.com/ghpvc/?username=halliana&style=for-the-badge&color=111827)](https://github.com/halliana)
+[![Alias](https://img.shields.io/badge/alias-Multiflora__Rose-020617?style=for-the-badge&logo=ghost&logoColor=22d3ee)](https://github.com/halliana)
+[![Specialties](https://img.shields.io/badge/web%20%7C%20crypto%20%7C%20pwn%20%7C%20rev-020617?style=for-the-badge&logo=hackthebox&logoColor=e5e7eb)](https://github.com/halliana)
 
 </div>
 
@@ -22,7 +22,7 @@ Multiflora_Rose is the public name. I like code with sharp edges, challenge logi
 > Half the fun is making the machine do the boring part for you.
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=halliana-maker&show_icons=true&theme=transparent&title_color=f43f5e&text_color=e5e7eb&icon_color=22d3ee&border_color=334155" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=halliana&show_icons=true&theme=transparent&title_color=f43f5e&text_color=e5e7eb&icon_color=22d3ee&border_color=334155" alt="GitHub stats" />
 </div>
 
 
@@ -30,11 +30,11 @@ Multiflora_Rose is the public name. I like code with sharp edges, challenge logi
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=halliana-maker&bg_color=020617&color=e5e7eb&line=f43f5e&point=22d3ee&area=true&hide_border=true" alt="Contribution graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=halliana&bg_color=020617&color=e5e7eb&line=f43f5e&point=22d3ee&area=true&hide_border=true" alt="Contribution graph" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=halliana-maker&layout=compact&theme=transparent&title_color=f43f5e&text_color=e5e7eb&border_color=334155" alt="Top languages" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=halliana&layout=compact&theme=transparent&title_color=f43f5e&text_color=e5e7eb&border_color=334155" alt="Top languages" />
 
-<img src="https://streak-stats.demolab.com?user=halliana-maker&theme=transparent&ring=f43f5e&fire=22d3ee&currStreakLabel=9fef00&sideLabels=e5e7eb&currStreakNum=e5e7eb&sideNums=e5e7eb&dates=94a3b8&border=334155" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=halliana&theme=transparent&ring=f43f5e&fire=22d3ee&currStreakLabel=9fef00&sideLabels=e5e7eb&currStreakNum=e5e7eb&sideNums=e5e7eb&dates=94a3b8&border=334155" alt="GitHub streak" />
 
 </div>
 

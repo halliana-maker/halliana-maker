@@ -23,24 +23,6 @@ Multiflora_Rose is the public name. I like code with sharp edges, challenge logi
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=halliana&show_icons=true&theme=transparent&title_color=f43f5e&text_color=e5e7eb&icon_color=22d3ee&border_color=334155" alt="GitHub stats" />
-
-</div>
-
-Live Signals
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=halliana&bg_color=020617&color=e5e7eb&line=f43f5e&point=22d3ee&area=true&hide_border=true" alt="Contribution graph" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=halliana&layout=compact&theme=transparent&title_color=f43f5e&text_color=e5e7eb&border_color=334155" alt="Top languages" />
-
-<img src="https://streak-stats.demolab.com?user=halliana&theme=transparent&ring=f43f5e&fire=22d3ee&currStreakLabel=9fef00&sideLabels=e5e7eb&currStreakNum=e5e7eb&sideNums=e5e7eb&dates=94a3b8&border=334155" alt="GitHub streak" />
-
-</div>
-
-<div align="center">
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,24:7c3aed,55:f43f5e,78:22d3ee,100:9fef00&height=150&section=footer&text=see%20you%20in%20the%20next%20challenge&fontColor=e5e7eb&fontSize=24&animation=twinkling" alt="Footer banner" />
 
 </div>

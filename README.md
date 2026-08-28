@@ -27,7 +27,7 @@ Multiflora_Rose is the public name. I like code with sharp edges, challenge logi
 
 </div>
 
-## Live Signals
+Live Signals
 
 <div align="center">
 
